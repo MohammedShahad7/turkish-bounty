@@ -46,7 +46,7 @@ const CLOUDINARY_CLOUD_NAME = "r3d2opzt";
 const CLOUDINARY_UPLOAD_PRESET = "turkish_bounty";
 
 // WhatsApp number: country code + phone number, digits only
-const WA = (import.meta.env.VITE_WHATSAPP_NUMBER || "").replace(/\D/g, "");
+const WA = (import.meta.env.WHATSAPP_NUMBER || "").replace(/\D/g, "");
 
 const STORE_INFO = {
   address: "Bangalure",
